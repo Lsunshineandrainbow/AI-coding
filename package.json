@@ -20,10 +20,14 @@
     "prepublishOnly": "npm run build"
   },
   "//keywords": "搜索关键词",
-  "keywords": [],
+  "keywords": [
+    "mcp",
+    "weather-mcp"
+  ],
   "author": "",
-  "license": "ISC",
-  "files": [],
+  "files": [
+    "build"
+  ],
   "dependencies": {
     "fastmcp": "^3.19.0",
      "zod": "^3.25.32"
