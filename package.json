@@ -1,0 +1,35 @@
+{
+  "name": "weather-mcp-demo",
+  "description": "一个基于天气 fastmcp的天气查询服务器",
+  "version": "1.0.0",
+  "//main": "告诉 Node.js 这个包的入口文件在哪里,们的源代码在 src/index.ts（TypeScript）TypeScript 需要编译成 JavaScript 才能运行编译后的文件会放在 build/ 目录",
+  "main": "build/index.js",
+  "//type": "告诉 Node.js 使用 ES 模块（import/export）， 而不是 CommonJS 模块（require/module.exports）",
+  "type": "module",
+  "//bin":"创建可执行命令， 1. 让你的包作为命令行工具使用 2.全局安装后可直接调用，用户可直接运行weather-mcp-server 3. 简化使用方式 不需要复杂的路径",
+  "bin": {
+    "weather-mcp-server": "build/index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "// build": "tsc 是 TypeScript Compiler（TypeScript 编译器）它会将 .ts 文件编译成 .js 文件 编译过程：src/index.ts → build/index.js",
+    "build": "tsc",
+    "// start": "这个脚本用来启动我们的天气 MCP 服务",
+    "start": "node build/index.js",
+    "//prepublishOnly": "发布前自动构建",
+    "prepublishOnly": "npm run build"
+  },
+  "//keywords": "搜索关键词",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "files": [],
+  "dependencies": {
+    "fastmcp": "^3.19.0",
+     "zod": "^3.25.32"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "@types/node": "^24.6.2"
+  }
+}
